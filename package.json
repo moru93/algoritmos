@@ -1,0 +1,9 @@
+{
+  "name": "algoritmos-Iyata",
+  "version": "1.0.0",
+  "description": "Soluciones de la Parte B de la evaluación técnica Iyata",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
